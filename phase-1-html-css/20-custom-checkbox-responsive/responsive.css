@@ -9,8 +9,42 @@
 }
 
 /* Media query */
-@media (min-width: 500px) and (max-width: 600px) {
+/* @media (min-width: 500px) and (max-width: 600px) {
     .box {
         background: green;
+    }
+} */
+
+/* 1. Kích thước viewport width bao nhiêu là của:
+        - Desktop
+        - Tablet
+        - Mobile
+   2. Tư duy để responsive nó như thế nào?
+*/
+
+.mobile,
+.tablet,
+.desktop {
+    display: none;
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+    .mobile {
+        display: block;
+    }
+}
+
+/* Tablet */
+@media (min-width: 576px) and (max-width: 991.98px) {
+    .tablet {
+        display: block;
+    }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+    .desktop {
+        display: block;
     }
 }
