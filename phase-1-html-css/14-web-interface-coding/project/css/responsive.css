@@ -1,0 +1,92 @@
+@media (max-width: 1199.98px) {
+    .course-catalog__list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px;
+    }
+
+    .site-header__link {
+        text-decoration: none;
+        color: #fff;
+        display: block;
+        padding: 20px 10px;
+        font-size: 1.3rem;
+    }
+
+    .logo {
+        width: 100px;
+    }
+
+    .course-catalog__list {
+        gap: 20px;
+    }
+
+    .course-catalog__layout {
+        gap: 20px;
+    }
+
+    .course-card__footer-wrapper {
+        gap: 20px;
+    }
+}
+
+/* Tablet -> 0 */
+@media (max-width: 991.98px) {
+    .container {
+        width: 780px;
+    }
+    .site-header__nav {
+        margin-left: 0;
+    }
+
+    .site-header__actions {
+        margin-left: 0;
+        gap: 15px;
+    }
+
+    .course-catalog__layout {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .course-catalog__sidebar {
+        display: none;
+    }
+
+    .site-header__search-toggle i,
+    .cart-shopping i {
+        font-size: 1.6rem;
+    }
+
+    .site-header__nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+
+        width: 70%;
+        background: black;
+    }
+
+    .site-header__nav .site-header__menu {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .site-header__item,
+    .site-header__link {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .site-header__link {
+        padding: 20px 40px;
+    }
+
+    .site-footer {
+        display: none;
+    }
+}
+
+/* Mobile -> 0 */
+@media (max-width: 767.98px) {
+}

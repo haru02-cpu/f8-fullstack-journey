@@ -47,8 +47,8 @@ input:focus-visible {
 }
 
 .container {
-    width: 100%;
-    max-width: 1170px;
+    width: 1200px;
+    max-width: 100%;
     margin-left: auto;
     margin-right: auto;
     padding: 0 15px;
@@ -565,7 +565,8 @@ input:focus-visible {
     margin-top: 40px;
 }
 
-.course-card__footer {
+.course-card__footer,
+.course-card__footer-wrapper {
     margin-top: auto;
     display: flex;
     justify-content: space-between;
