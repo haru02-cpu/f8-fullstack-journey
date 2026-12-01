@@ -1,4 +1,12 @@
-.box {
+/* Tablet -> 0 */
+@media (max-width: 991.98px) {
+}
+
+/* Mobile -> 0 */
+@media (max-width: 767.98px) {
+}
+
+/* .box {
     height: 300px;
     background: orange;
     display: flex;
@@ -6,7 +14,7 @@
     justify-content: center;
     font-weight: bold;
     font-size: 50px;
-}
+} */
 
 /* Media query */
 /* @media (min-width: 500px) and (max-width: 600px) {
@@ -22,29 +30,70 @@
    2. Tư duy để responsive nó như thế nào?
 */
 
-.mobile,
-.tablet,
+/* 
+- Mobile first: Mobile --> Tablet --> Desktop (min-width)
+    - Code không trong breakpoint => mobile
+    - Code trong breakpoint => tablet, desktop
+    - CSS kế thừa từ màn bé -> màn to
+
+- Desktop first: Desktop --> Tablet --> Mobile (max-width)
+    - Code không trong breakpoint => desktop
+    - Code trong breakpoint => tablet, mobile
+    - CSS kế thừa từ màn to -> màn bé 
+ */
+
+/* sm, md, lg, xl, ...*/
+
+/*=== Mobile first ===*/
+/* .tablet,
 .desktop {
     display: none;
 }
 
-/* Mobile */
-@media (max-width: 575.98px) {
+@media (min-width: 768px) {
     .mobile {
-        display: block;
+        display: none;
     }
-}
 
-/* Tablet */
-@media (min-width: 576px) and (max-width: 991.98px) {
     .tablet {
         display: block;
     }
 }
 
-/* Desktop */
 @media (min-width: 992px) {
+    .tablet {
+        display: none;
+    }
+
     .desktop {
         display: block;
     }
-}
+} */
+
+/*=== Desktop first ===*/
+/* .mobile,
+.tablet {
+    display: none;
+} */
+
+/* Tablet -> 0 */
+/* @media (max-width: 991.98px) {
+    .desktop {
+        display: none;
+    }
+
+    .tablet {
+        display: block;
+    }
+} */
+
+/* Mobile -> 0 */
+/* @media (max-width: 767.98px) {
+    .tablet {
+        display: none;
+    }
+
+    .mobile {
+        display: block;
+    }
+} */
