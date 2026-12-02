@@ -33,7 +33,8 @@ phase-1-html-css/
   14-web-interface-coding/
   15-position-transition-transform/
   16-other-css-properties/
-  17-animation-bem-table-iframe-video-audio/  
+  17-animation-bem-table-iframe-video-audio/
+  18
 ```
 
 - Each chapter folder holds its exercises and any small project for that lesson.
